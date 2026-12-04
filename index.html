@@ -1,0 +1,478 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PARZIVAL — The Unknown</title>
+  <meta name="description" content="PARZIVAL — To Make Things Matter. A creative universe by a game developer.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 3D BACKGROUND -->
+  <canvas id="world"></canvas>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <a href="#home" class="logo">PARZIVAL<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle">Menu</button>
+
+    <nav id="navigation">
+      <a href="#worlds">Worlds</a>
+      <a href="#vault">The Vault</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="motion-toggle" id="motionToggle">
+      Reduce Motion
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+
+        <p class="eyebrow">PERSONAL PORTFOLIO</p>
+
+        <h1>
+          THE<br>
+          <span>UNKNOWN.</span>
+        </h1>
+
+        <p class="hero-description">
+          Every world begins with an idea.
+          Every idea begins somewhere unknown.
+        </p>
+
+        <p class="brand-line">To Make Things Matter.</p>
+
+        <div class="hero-buttons">
+          <a href="#worlds" class="button button-primary">
+            Discover My Worlds
+          </a>
+
+          <button class="button button-outline" id="enterWorld">
+            Enter Exploration
+          </button>
+        </div>
+
+        <p class="explore-hint" id="exploreHint">
+          Exploration mode is optional. You can browse the website normally.
+        </p>
+
+      </div>
+
+      <div class="scroll-indicator">
+        <span></span>
+        SCROLL TO DISCOVER
+      </div>
+    </section>
+
+
+    <!-- WORLDS / PROJECTS -->
+  <section class="section" id="worlds">
+
+    <div class="section-heading">
+      <p class="eyebrow">01 / WORLDS</p>
+      <h2>Worlds I've <span>Created.</span></h2>
+      <p>
+        Ideas. Experiences.
+        Each one begins with a world waiting to be explored.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <!-- LUMA -->
+      <article class="project-card">
+        <div class="project-art luma-art">
+          <img src="images/Website-ProjectCard-Luma2.png"
+            alt="Luma: The Last Little Light gameplay artwork">
+          <span>01</span>
+          
+        </div>
+
+        <div class="project-info">
+          <p class="project-status">RELEASED</p>
+          <h3>Luma: The Last Little Light</h3>
+          <p>
+            A little firefly, a stolen light, and a journey
+            about finding your own worth.
+          </p>
+          <div class="tags">
+            <span>Unity</span>
+            <span>2D</span>
+            <span>Endless Runner</span>
+          </div>
+          <a href="https://parzivalcreates.itch.io/luma"
+            target="_blank" rel="noopener noreferrer">
+            Explore Game ↗
+          </a>
+        </div>
+      </article>
+
+      <!-- THE GLADE PROTOCOL -->
+      <article class="project-card">
+        <div class="project-art glade-art">
+          <span>02</span>
+          <div class="art-symbol">⌘</div>
+        </div>
+
+        <div class="project-info">
+          <p class="project-status">IN DEVELOPMENT</p>
+          <h3>The Glade Protocol</h3>
+          <p>
+            A Horror-psychology thriller.
+          </p>
+          <p>
+            Stay tuned for more updates....
+          </p>
+          <div class="tags">
+            <span>Unreal Engine 5</span>
+            <span>Blueprints</span>
+            <span>In Progress</span>
+          </div>
+          <a href="#contact">Discover More ↗</a>
+        </div>
+      </article>
+
+      <!-- ECHOES OF THE FLOOD -->
+      <article class="project-card">
+        <div class="project-art echoes-art">
+          <img src="images/Website-ProjectCard-EchoesOfTheFlood1.png"
+            alt="Luma: The Last Little Light gameplay artwork">
+          <span>03</span>
+
+        </div>
+
+        <div class="project-info">
+          <p class="project-status">IN DEVELOPMENT</p>
+          <h3>Echoes of the Flood</h3>
+          <p>
+            A world shaped by disaster, where the past and present
+            hold the keys to survival.
+          </p>
+          <div class="tags">
+            <span>Unreal Engine</span>
+            <span>C++</span>
+            <span>Blueprints</span>
+          </div>
+          <a href="#contact">Discover More ↗</a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="section-footnote">
+      MORE WORLDS WILL FIND THEIR WAY HERE.
+    </p>
+
+  </section>
+
+
+    <!-- VAULT -->
+    <section class="section vault-section" id="vault">
+
+      <div class="section-heading">
+        <p class="eyebrow">02 / CLASSIFIED ARCHIVE</p>
+        <h2>The <span>Vault.</span></h2>
+        <p>
+          Not every idea is ready to become a world.
+          Some, are to be made better to face the light.
+        </p>
+      </div>
+
+      <div class="vault-container">
+
+        <div class="vault-lock" id="vaultLock">
+          <div class="lock-symbol">⌑</div>
+          <h3>ARCHIVES</h3>
+          <p>Soon to face the light</p>
+          <button class="button button-primary" id="unlockVault">
+            Attempt Access
+          </button>
+        </div>
+
+        <div class="vault-content" id="vaultContent">
+          <p class="eyebrow">ACCESS GRANTED</p>
+          <h3>Fragments of the Unknown</h3>
+
+          <div class="vault-grid">
+
+            <article class="vault-item">
+              <span>ARCHIVE 001</span>
+              <h4>HEATSEEKER MULTIPLAYER</h4>
+              <p>Think Pong, only angrier and multiplayer.</p>
+              <p>A ball that never calms the hell down, players deflecting like their lives depend on it, and a scoring system that makes sure bragging rights are earned, not given.</p>
+            </article>
+
+            <article class="vault-item">
+              <span>ARCHIVE 002</span>
+              <h4>SHINZOU</h4>
+              <p>A spirit-soul transforming Samurai with a katana, set to face a demonic dragon of the dark ages.</p>
+            </article>
+
+            <article class="vault-item">
+              <span>ARCHIVE 003</span>
+              <h4>DARKNESS SURROUNDED</h4>
+              <p>An early horror-inspired project. Don't let the gargoyles or the rock sculptures fool you.</p>
+            </article>
+
+            <article class="vault-item">
+              <span>ARCHIVE 004</span>
+              <h4>SCALAR</h4>
+              <p>A sci-fi endless runner, that is in dire need of polish.</p>
+            </article>
+
+            <article class="vault-item">
+              <span>ARCHIVE 005</span>
+              <h4>SPENCER</h4>
+              <p>An early prototype of the story of a little boy who survives alone in a blizzard, trying to collect food, timber to keep himself warm and the ocassional treasure.</p>
+            </article>
+
+            <article class="vault-item">
+              <span>ARCHIVE 006</span>
+              <h4>ZIG-ZAG-ZOOM</h4>
+              <p>An endless-runner car game that demands sharp senses. Watch out for those turns!</p>
+            </article>
+
+          </div>
+
+          <button class="button button-outline" id="lockVault">
+            Reseal Archive
+          </button>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+
+      <div class="section-heading">
+        <p class="eyebrow">03 / THE CREATOR</p>
+        <h2>Behind the <span>Worlds.</span></h2>
+      </div>
+
+      <div class="about-content">
+
+        <div class="about-statement">
+          <h3>
+            A level tells it's story way before a word is spoken,
+            and that's what I aim to create,
+            A story that players would love to say for a second time.
+          </h3>
+        </div>
+
+        <div class="about-details">
+          <p>
+            I'm a game developer with an unhealthy obsession with
+            making pixels emotional.
+          </p>
+
+          <p>
+            I specialize in building worlds that feel alive - whether
+            that's through Blueprint system that reacts to player choices,
+            or an AI that remembers what you said three scenes ago.
+          </p>
+
+          <p>
+            I work with Unity and Unreal Engine, using C#, C++,
+            and visual scripting to turn ideas into playable worlds.
+          </p>
+
+          <p>
+            PARZIVAL is where my projects, experiments and ideas
+            come together under one roof.
+          </p>
+
+          <div class="skills">
+            <span>Unity</span>
+            <span>Unreal Engine</span>
+            <span>C#</span>
+            <span>C++</span>
+            <span>Blueprints</span>
+            <span>Gameplay Programming</span>
+            <span>Game Design</span>
+            <span>Interactive Experiences</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <!-- CONTACT -->
+<footer class="section contact-section" id="contact">
+
+  <p class="eyebrow">04 / THE NEXT CHAPTER</p>
+
+  <h2>Let's Make<br><span>Something Matter.</span></h2>
+
+  <p>
+    Have an idea, an opportunity, or a world worth building?
+    Let's talk.
+  </p>
+
+  <div class="contact-form-container">
+    <form
+      class="contact-form"
+      action="https://formspree.io/f/xqpqrdya"
+      method="POST"
+    >
+      <input type="hidden" name="_subject" value="New message from PARZIVAL">
+
+      <!-- Honeypot spam protection -->
+      <input
+        type="text"
+        name="_gotcha"
+        tabindex="-1"
+        autocomplete="off"
+        class="form-honeypot"
+        aria-hidden="true"
+      >
+
+      <label for="contactName">Your name</label>
+      <input
+        id="contactName"
+        type="text"
+        name="name"
+        placeholder="Enter your name"
+        autocomplete="name"
+        maxlength="100"
+        required
+      >
+
+      <label for="contactEmail">Your email</label>
+      <input
+        id="contactEmail"
+        type="email"
+        name="email"
+        placeholder="you@example.com"
+        autocomplete="email"
+        maxlength="254"
+        required
+      >
+
+      <label for="contactSubject">Subject</label>
+      <input
+        id="contactSubject"
+        type="text"
+        name="subject"
+        placeholder="What would you like to discuss?"
+        maxlength="150"
+      >
+
+      <label for="contactMessage">Your message</label>
+      <textarea
+        id="contactMessage"
+        name="message"
+        rows="6"
+        placeholder="Tell me a little about it..."
+        maxlength="5000"
+        required
+      ></textarea>
+
+      <label class="privacy-consent">
+        <input type="checkbox" name="privacy_acknowledgement" value="Accepted" required>
+        <span>
+          I've read the <a href="privacy-policy.html" target="_blank">Privacy Policy</a>
+          and understand how my contact information will be used.
+        </span>
+      </label>
+
+      <button type="submit" class="button button-primary">
+        Send Message ↗
+      </button>
+    </form>
+
+    <p class="contact-alternative">
+      Prefer email?
+      <a href="mailto:pauljohn.shaji@yahoo.com">pauljohn.shaji@yahoo.com</a>
+    </p>
+  </div>
+
+  <div class="footer-bottom">
+    <a href="#home" class="logo">PARZIVAL<span>.</span></a>
+    <p>TO MAKE THINGS MATTER.</p>
+
+    <div class="footer-links">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="https://www.linkedin.com/in/paul-john-shaji-8b2b68208"
+         target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a href="https://parzivalcreates.itch.io"
+         target="_blank" rel="noopener noreferrer">itch.io ↗</a>
+    </div>
+
+    <p>© 2026 PARZIVAL</p>
+  </div>
+
+</footer>
+
+  </main>
+
+
+  <!-- EXPLORATION MODE INTERFACE -->
+  <div class="explore-hud" id="exploreHud">
+    <div class="hud-message">
+      <p>YOU HAVE ENTERED THE UNKNOWN</p>
+      <small>WASD to move · Mouse to look · ESC to exit</small>
+    </div>
+
+    <button class="button button-outline" id="exitWorld">
+      Exit Exploration
+    </button>
+  </div>
+
+   <!-- ANALYTICS CONSENT -->
+<div class="consent-banner" id="consentBanner" role="dialog"
+     aria-label="Analytics preferences" aria-live="polite" hidden>
+  <div class="consent-content">
+    <p class="eyebrow">YOUR PRIVACY</p>
+    <h3>A little transparency.</h3>
+    <p>
+      The website can use Google Analytics to understand how visitors
+      explore the website. Analytics will only run if you choose to accept.
+      You can change your choice later through the Privacy Policy.
+    </p>
+  </div>
+
+  <div class="consent-actions">
+    <button class="button button-primary" id="acceptAnalytics">
+      Accept Analytics
+    </button>
+    <button class="button button-outline" id="rejectAnalytics">
+      Reject
+    </button>
+  </div>
+</div>
+
+
+  <!-- THREE.JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- WEBSITE LOGIC -->
+  <script src="script.js"></script>
+
+  <!-- ANALYTICS CONSENT -->
+  <script src="consent.js"></script>
+
+</body>
+</html>
